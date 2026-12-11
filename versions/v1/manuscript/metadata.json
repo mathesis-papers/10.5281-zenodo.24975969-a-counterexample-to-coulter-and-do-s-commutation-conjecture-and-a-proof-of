@@ -1,0 +1,24 @@
+{
+  "abstract": "We refute Conjecture 5.4(a) and give a direct proof of Conjecture 5.8 of Coulter and Do, arXiv:2506.04002v1, Sections 5.1–5.2, pp. 34 and 37, identifying their operator sum on full coset-type indicators with the earlier cut–join–twist action of Fesler, Hahn, Karev and Markwig (arXiv:2508.06188v1, 8 August 2025, Section 5.1 and Appendix B, equation (11)). An explicit vector in X(6) gives coefficients 78 and 81 in the two operator orders at b=2, and their exact polynomial difference is 1-b^2. The refined and original generators agree on full type indicators but differ on general matching vectors; the intermediate vectors in arbitrary products need not be type indicators. For every k≥1, a complete alternating-cycle count and normalization argument prove the characteristic identity. The counterexample embeds at every k≥6; polynomial intertwining gives the Jack eigenvectors for the sum.",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/627e4d7fb3a76d69fcfa5a7b9aaaa068095773e3/D5/S3/Combinatorics/PerfectMatchings/DeformedJucysMurphyOccurrence.lean",
+  "id": "coulter-do-conjectures-5-4a-5-8",
+  "license": "cc-by-4.0",
+  "problem_ids": [
+    "coulter-do-2025-conjecture-5-8",
+    "coulter-do-2025-deformed-jucys-murphy-noncommutation"
+  ],
+  "revision": 1,
+  "summary": "The exact 78/81 certificate refutes the original commutation conjecture, with polynomial difference 1-b^2. A complete proof of the characteristic identity explains its precise relation to the earlier Fesler–Hahn–Karev–Markwig action and their partial positive result.",
+  "title": "A counterexample to Coulter and Do's commutation conjecture and a proof of their characteristic identity",
+  "topic": "Combinatorics: deformed Jucys–Murphy operators, pair partitions and Jack symmetric functions"
+}

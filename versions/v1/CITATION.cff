@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A counterexample to Coulter and Do's commutation conjecture and a proof of their characteristic identity"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-11"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/coulter-do-conjectures-5-4a-5-8?version=1"
+license: "CC-BY-4.0"

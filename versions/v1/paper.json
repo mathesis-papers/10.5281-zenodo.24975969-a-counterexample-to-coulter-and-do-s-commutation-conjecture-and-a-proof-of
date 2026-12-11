@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 109477,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3c68731026b9929198d898dc68f2338a8e581d750aa0869f7ab7bca823a905be",
+      "sha256": "3c68731026b9929198d898dc68f2338a8e581d750aa0869f7ab7bca823a905be"
+    },
+    "source": {
+      "bytes": 15459,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "173b3c92801568052a5f809dba6633ae044c2dd104800e85c8336bf11cf75303",
+      "sha256": "173b3c92801568052a5f809dba6633ae044c2dd104800e85c8336bf11cf75303"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Conjecture 5.4(a) and give a direct proof of Conjecture 5.8 of Coulter and Do, arXiv:2506.04002v1, Sections 5.1–5.2, pp. 34 and 37, identifying their operator sum on full coset-type indicators with the earlier cut–join–twist action of Fesler, Hahn, Karev and Markwig (arXiv:2508.06188v1, 8 August 2025, Section 5.1 and Appendix B, equation (11)). An explicit vector in X(6) gives coefficients 78 and 81 in the two operator orders at b=2, and their exact polynomial difference is 1-b^2. The refined and original generators agree on full type indicators but differ on general matching vectors; the intermediate vectors in arbitrary products need not be type indicators. For every k≥1, a complete alternating-cycle count and normalization argument prove the characteristic identity. The counterexample embeds at every k≥6; polynomial intertwining gives the Jack eigenvectors for the sum.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "627e4d7fb3a76d69fcfa5a7b9aaaa068095773e3",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/627e4d7fb3a76d69fcfa5a7b9aaaa068095773e3/D5/S3/Combinatorics/PerfectMatchings/DeformedJucysMurphyOccurrence.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 109477,
+      "sha256": "3c68731026b9929198d898dc68f2338a8e581d750aa0869f7ab7bca823a905be",
+      "url": "/api/v1/collected-papers/coulter-do-conjectures-5-4a-5-8/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-11T12:06:15.313787483Z",
+    "record": "coulter-do-conjectures-5-4a-5-8",
+    "repository_name": "10.5281-zenodo.24975969-a-counterexample-to-coulter-and-do-s-commutation-conjecture-and-a-proof-of",
+    "source": {
+      "bytes": 15459,
+      "sha256": "173b3c92801568052a5f809dba6633ae044c2dd104800e85c8336bf11cf75303",
+      "url": "/api/v1/collected-papers/coulter-do-conjectures-5-4a-5-8/files/source?version=1"
+    },
+    "title": "A counterexample to Coulter and Do's commutation conjecture and a proof of their characteristic identity",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-11T12:06:15.313787483Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "coulter-do-conjectures-5-4a-5-8"
+  }
+}

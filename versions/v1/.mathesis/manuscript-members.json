@@ -1,0 +1,41 @@
+{
+  "archive_bytes": 15459,
+  "archive_sha256": "173b3c92801568052a5f809dba6633ae044c2dd104800e85c8336bf11cf75303",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v1/manuscript/README.md": {
+      "archive_path": "README.md",
+      "bytes": 2888,
+      "sha256": "6ede3187322a4c2655f7dbc5a03f8fdbd8f9c20313f58dcab3748277716af68b"
+    },
+    "versions/v1/manuscript/certificate.py": {
+      "archive_path": "certificate.py",
+      "bytes": 1021,
+      "sha256": "ed99d015d3ec2b84e097e7f7aa8544dc8c02706fe338514e3f0be57f971c0a52"
+    },
+    "versions/v1/manuscript/metadata.json": {
+      "archive_path": "metadata.json",
+      "bytes": 2078,
+      "sha256": "bd091b0b85b4fe361b3b2c708ca63d5e50b4dffe385965174943751e94db843c"
+    },
+    "versions/v1/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 25165,
+      "sha256": "fd0e67566a5e3ed8b288377cc7057838c063ca059370ab26e75efc677aa7d617"
+    },
+    "versions/v1/manuscript/symbolic_coefficients.py": {
+      "archive_path": "symbolic_coefficients.py",
+      "bytes": 1244,
+      "sha256": "55066ac015889f8869cba138739d219d8b2d7f18c05c25a72701957055ccb37a"
+    },
+    "versions/v1/manuscript/verify_counts.py": {
+      "archive_path": "verify_counts.py",
+      "bytes": 3830,
+      "sha256": "55324b6b6609fd1fa186fa7421b10eac6735e4d158f87a8a973db00ea85a5bb2"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 1
+}
